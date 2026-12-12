@@ -72,6 +72,6 @@ Closed-loop trajectory tracking was validated in MATLAB/Simulink (`Simscape Mult
 
 ```text
 ├── Simulation/             # Simulink & Simscape Multibody models (.slx)
-├── Scripts/              # MATLAB initialization, gravity LUT, and plotting scripts (.m)
+├── MATLAB_Scripts/              # MATLAB initialization, gravity LUT, and plotting scripts (.m)
 └── docs/
     └── images/           # CAD assembly and Simulink model architecture figures
