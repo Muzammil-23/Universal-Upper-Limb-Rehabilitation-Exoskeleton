@@ -68,7 +68,7 @@ Closed-loop trajectory tracking was validated in MATLAB/Simulink (`Simscape Mult
 
 ---
 
-## 5. Repository Structure & How to Run
+## 5. Repository Structure
 
 ```text
 ├── Simulation/             # Simulink & Simscape Multibody models (.slx)
