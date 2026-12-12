@@ -44,7 +44,7 @@ Static structural analysis (`Static_Arm_Gravity`) was performed in SolidWorks Si
 The human-exoskeleton system is modeled as a two-link manipulator in the sagittal plane:
 $$M(q)\ddot{q} + C(q,\dot{q})\dot{q} + G(q) + \tau_f = \tau_a + \tau_{ext}$$
 
-![Simulink and Simscape Control Model](docs/images/simulink_model.pdf)
+![Simulink and Simscape Control Model](docs/images/simulink_model.png)
 *Complete Simulink model showing the rigid-body joint chain (`Revolute1`, `Revolute2`) and dual-loop gravity-compensated PD controllers.*
 
 ### Control Strategy
