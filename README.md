@@ -14,9 +14,9 @@ A low-cost, locally manufacturable, 5-DOF wearable upper-limb exoskeleton design
 ## 1. Clinical Motivation & Engineering Objectives
 Stroke frequently impairs upper-limb motor function, requiring high-repetition physiotherapy that causes clinician fatigue and is limited by the high cost of imported robotic rehabilitation systems. Based on clinical interviews with practicing physiotherapists, this system prioritizes:
 * **Anatomical Joint Alignment:** Mechanical axes aligned with natural shoulder and elbow rotation centers to prevent shear forces and injury.
-* **Dual-Mode Rehabilitation:** **Passive mode** (fixed trajectory tracking for early-stage recovery) and **Active-Assistive mode** (impedance/intent-driven assistance via surface EMG and IMU signals).
+* **Dual-Mode Rehabilitation:** **Passive mode** (fixed trajectory tracking for early-stage recovery) and **Active-Assistive mode** (intent-driven assistance via surface EMG and IMU signals).
 * **Redundant Safety:** Mechanical hex-nut hard stops on joints paired with software range-of-motion (ROM) and torque saturation checks.
-* **Local Manufacturability:** Fabricated using CNC/laser-cut stainless steel links, 3D-printed cuffs/brackets, and locally sourced smart servos (~PKR 138,900 estimated BOM).
+* **Local Manufacturability:** Fabricated using CNC/laser-cut stainless steel links, 3D-printed cuffs/brackets, and locally sourced materials.
 
 ---
 
@@ -28,7 +28,6 @@ Stroke frequently impairs upper-limb motor function, requiring high-repetition p
 | **Actuation & Drive** | ST3025 smart servos (Shoulder, 8:1 reduction, $\ge 16\text{ N}\cdot\text{m}$ req.) & ST3215 (Elbow, 6:1 reduction, $\ge 4.2\text{ N}\cdot\text{m}$ req.) via GT2 60T timing belts |
 | **Sensing & Intent** | Surface EMG (biceps & deltoid), 6-axis IMU, and integrated servo position/velocity/current feedback |
 | **Embedded Control** | ESP32 microcontroller communicating over a serial bus driver |
-| **Power** | 11.1 V, 5000 mAh Li-Po battery pack |
 
 ### CAD & Structural Validation (SolidWorks FEA)
 ![CAD Assembly](docs/images/cad_assembly.png)
@@ -36,7 +35,7 @@ Stroke frequently impairs upper-limb motor function, requiring high-repetition p
 
 Static structural analysis (`Static_Arm_Gravity`) was performed in SolidWorks Simulation under worst-case horizontal loading ($17.7\text{ N}$ upper arm + $17.17\text{ N}$ forearm/hand):
 * **Maximum Von Mises Stress:** $22.87\text{ MPa}$ (at the shoulder bracket bend) vs. $292\text{ MPa}$ material yield strength.
-* **Minimum Factor of Safety (FOS):** **13**, confirming structural safety and identifying opportunities for topology weight reduction in Phase 2.
+* **Minimum Factor of Safety (FOS):** **1.7**, confirming structural safety and identifying opportunities for topology weight reduction in Phase 2.
 
 ---
 
