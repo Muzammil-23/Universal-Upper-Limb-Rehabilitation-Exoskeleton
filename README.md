@@ -61,10 +61,17 @@ Closed-loop trajectory tracking was validated in MATLAB/Simulink (`Simscape Mult
 
 ---
 
-## 4. Repository Structure & How to Run
+## 4. Roadmap & Ongoing Work
+* CNC laser cutting of stainless steel links & 3D printing of cuffs/brackets
+* ESP32 firmware implementation for ST3025/ST3215 serial bus control
+* sEMG/IMU signal conditioning and active-assistive impedance bench testing
+
+---
+
+## 5. Repository Structure & How to Run
 
 ```text
-├── simscape/             # Simulink & Simscape Multibody models (.slx)
-├── scripts/              # MATLAB initialization, gravity LUT, and plotting scripts (.m)
+├── Simulation/             # Simulink & Simscape Multibody models (.slx)
+├── Scripts/              # MATLAB initialization, gravity LUT, and plotting scripts (.m)
 └── docs/
     └── images/           # CAD assembly and Simulink model architecture figures
