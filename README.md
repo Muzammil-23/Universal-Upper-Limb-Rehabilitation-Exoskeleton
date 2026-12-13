@@ -30,8 +30,8 @@ Stroke frequently impairs upper-limb motor function, requiring high-repetition p
 | **Embedded Control** | ESP32 microcontroller communicating over a serial bus driver |
 
 ### CAD & Structural Validation (SolidWorks FEA)
-![CAD Assembly](docs/images/cad_assembly.png)
-*Isometric view of the SolidWorks assembly featuring adjustable slotted forearm rails, GT2 timing pulley drives, actuator mounting brackets, and mechanical joint range stops.*
+![CAD Assembly](docs/images/cad_assembly.jpeg)
+*Isometric view of the SolidWorks assembly featuring GT2 timing pulley drives, actuator mounting brackets, and mechanical joint range stops.*
 
 Static structural analysis (`Static_Arm_Gravity`) was performed in SolidWorks Simulation under worst-case horizontal loading ($17.7\text{ N}$ upper arm + $17.17\text{ N}$ forearm/hand):
 * **Maximum Von Mises Stress:** $22.87\text{ MPa}$ (at the shoulder bracket bend) vs. $292\text{ MPa}$ material yield strength.
